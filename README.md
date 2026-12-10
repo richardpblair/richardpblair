@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./assets/banner.png" alt="Richard P. Blair - Cybersecurity Portfolio" width="100%">
+  <img src="assets/Richard Blair Cybersecurity Banner.png" alt="Richard P. Blair - Cybersecurity Portfolio" width="100%">
 </p>
 
 <h1 align="center">Richard P. Blair</h1>
