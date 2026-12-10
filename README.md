@@ -3,18 +3,12 @@
   <img src="assets/Richard Blair Cybersecurity Banner.png" alt="Richard P. Blair - Cybersecurity Portfolio" width="100%">
 </p>
 
-<h1 align="center">Richard P. Blair</h1>
-
-<p align="center">
-  Cybersecurity Student | CompTIA Certified | U.S. Army Veteran
-</p>
-
 <p align="center">
   <a href="https://www.linkedin.com/in/richardpblair/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHRleHQgeD0iMiIgeT0iMjAiIGZvbnQtc2l6ZT0iMjIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IndoaXRlIj5pbjwvdGV4dD48L3N2Zz4=" alt="LinkedIn">
   </a>
   <a href="https://richardpblair.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit_Website-C9A84C?style=for-the-badge&logo=github" alt="Portfolio">
+    <img src="https://img.shields.io/badge/Portfolio_Website-C9A84C?style=for-the-badge" alt="Portfolio Website">
   </a>
 </p>
 
@@ -43,28 +37,26 @@ management, cloud security, and information security.
 
 ## Certifications and Credentials
 
-![Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=flat-square)
-![Network+](https://img.shields.io/badge/CompTIA-Network%2B-C8202F?style=flat-square)
-![A+](https://img.shields.io/badge/CompTIA-A%2B-C8202F?style=flat-square)
-![Project+](https://img.shields.io/badge/CompTIA-Project%2B-C8202F?style=flat-square)
-![ITIL](https://img.shields.io/badge/ITIL-4_Foundation-65429A?style=flat-square)
-![Google](https://img.shields.io/badge/Google-Cybersecurity-4285F4?style=flat-square)
+### Individual Certifications
 
-### Individual Credentials
+![Security+](https://img.shields.io/badge/CompTIA_Security%2B-C8202F?style=for-the-badge)
+![Network+](https://img.shields.io/badge/CompTIA_Network%2B-C8202F?style=for-the-badge)
+![A+](https://img.shields.io/badge/CompTIA_A%2B-C8202F?style=for-the-badge)
+![Project+](https://img.shields.io/badge/CompTIA_Project%2B-C8202F?style=for-the-badge)
 
-- CompTIA Security+
-- CompTIA Network+
-- CompTIA A+
-- CompTIA Project+
-- ITIL 4 Foundation
-- Google Cybersecurity Specialization
+![ITIL](https://img.shields.io/badge/ITIL_4_Foundation-65429A?style=for-the-badge)
+![Google](https://img.shields.io/badge/Google_Cybersecurity-4285F4?style=for-the-badge)
 
 ### CompTIA Stackable Certifications
 
-- Secure Infrastructure Specialist (CSIS)
-- IT Operations Specialist (CIOS)
+![CSIS](https://img.shields.io/badge/CompTIA_CSIS-C8202F?style=for-the-badge)
+![CIOS](https://img.shields.io/badge/CompTIA_CIOS-C8202F?style=for-the-badge)
+
+- **CSIS:** CompTIA Secure Infrastructure Specialist
+- **CIOS:** CompTIA IT Operations Specialist
 
 ---
+
 
 ## Technical Competencies
 
